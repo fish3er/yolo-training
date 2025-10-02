@@ -2,5 +2,5 @@ path: C:/Users/Fisher/PycharmProjects/yolo-training/datasets/my_dataset/
 train: images/train
 val: images/val
 
-nc: 1
-names: ['enemy']
+nc: 2
+names: ['enemy', 'jett']
