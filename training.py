@@ -1,7 +1,7 @@
 from ultralytics import YOLO
 
 # wczytaj model startowy (np. YOLOv8s – small)
-model = YOLO('C:/Users/Fisher/PycharmProjects/yolo-training/runs/detect/train28/weights/best.pt')
+model = YOLO('C:/Users/Fisher/PycharmProjects/yolo-training/runs/detect/train30/weights/best.pt')
 
 # trenuj
 model.train(
